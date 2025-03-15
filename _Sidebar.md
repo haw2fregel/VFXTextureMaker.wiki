@@ -1,4 +1,4 @@
-　[[home]]
+　[トップ](https://github.com/haw2fregel/VFXTextureMaker/wiki)
 <details>
 <summary>スタートアップ</summary>
 　・[[インストール]]
