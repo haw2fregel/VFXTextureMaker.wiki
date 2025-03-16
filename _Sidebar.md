@@ -1,9 +1,10 @@
 　[トップ](https://github.com/haw2fregel/VFXTextureMaker/wiki)
 <details>
 <summary>スタートアップ</summary>
-　・[[インストール]]
-　・[[テクスチャ生成をはじめる]]
-　・[[ウィンドウの解説]]
+　・[[インストール]]  
+
+　・[[テクスチャ生成をはじめる]]  
+　・[[ウィンドウの解説]]  
 </details>
 <details>
 <summary>使用方法</summary>
