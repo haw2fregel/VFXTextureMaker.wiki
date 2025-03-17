@@ -5,10 +5,20 @@
 
 　・[[テクスチャ生成をはじめる]]  
 　・[[ウィンドウの解説]]  
+
 </details>
 <details>
-<summary>使用方法</summary>
+<summary>チュートリアル</summary>
 </details>
+
+<details>
+<summary>Layer一覧</summary>
+</details>
+
+<details>
+<summary>Tips</summary>
+</details>
+
 <details>
 <summary>[[更新履歴]]</summary>
 　・[[v1.1.0]]
