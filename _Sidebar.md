@@ -11,7 +11,7 @@
 </details>
 <details>
 <summary>[[更新履歴]]</summary>
-　・v1.1.0
+　・[[v1.1.0]]
 </details>
 
 　[[ライセンス]]
