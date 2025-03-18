@@ -1,6 +1,6 @@
 
 
-|`Draw/Draw`<br>画面全体を塗りつぶすLayerです|![image](https://github.com/user-attachments/assets/dfffeccc-6044-4b84-8604-d29d8b2a0cc7)|
+|`Draw/Draw`<br>テクスチャ全体を塗りつぶすLayerです|![image](https://github.com/user-attachments/assets/dfffeccc-6044-4b84-8604-d29d8b2a0cc7)|
 |---|---|
 
 # Draw
