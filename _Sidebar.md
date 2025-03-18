@@ -13,11 +13,13 @@
 
 <details>
 <summary>Layer</summary>
+
+　・Draw  
+　　・[[Draw]]  
+　　・[[Noise]]  
+　　・[[Texture]]  
+　　・[[Shape]]  
 </details>
-　・Draw
-
-　　・[[Draw]]
-
 <details>
 <summary>Tips</summary>
 </details>
