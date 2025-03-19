@@ -6,10 +6,10 @@
 # Draw
 
 
-|`Draw`<br>描画カラーを制御します|![image](https://github.com/user-attachments/assets/8a22d556-5f7b-45ca-9941-54343dcd8723)|
-|---|---|
-|操作例|![DrawColor](https://github.com/user-attachments/assets/146e6c91-b641-4f2e-98eb-56eaebef1bb4)|
-|`Draw Color`<br>描画カラーを制御します|![image](https://github.com/user-attachments/assets/809835c1-477d-4096-b8ef-72c1584d6505)|
+|`Draw`<br>描画カラーを制御します||![image](https://github.com/user-attachments/assets/8a22d556-5f7b-45ca-9941-54343dcd8723)|
+|---|---|---|
+|操作例||![DrawColor](https://github.com/user-attachments/assets/146e6c91-b641-4f2e-98eb-56eaebef1bb4)|
+|`Draw Color`<br>描画カラーを制御します|Draw *= DrawColor|![image](https://github.com/user-attachments/assets/809835c1-477d-4096-b8ef-72c1584d6505)|
 
 # Opacity
 
