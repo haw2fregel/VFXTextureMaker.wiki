@@ -6,11 +6,6 @@
 　・[[テクスチャ生成をはじめる]]  
 　・[[ウィンドウの解説]]  
 
-</details>
-<details>
-<summary>チュートリアル</summary>
-</details>
-
 <details>
 <summary>[[Layer]]</summary>
 　・[[Clear]]  
@@ -36,9 +31,6 @@
 　　・[[Filter_Posterize]]  
 
 　・[[CustomShader]]  
-</details>
-<details>
-<summary>Tips</summary>
 </details>
 
 <details>
