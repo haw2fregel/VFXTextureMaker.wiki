@@ -32,7 +32,7 @@
 　　・[[Filter_Blur]]  
 　　・[[Filter_GradationSample]]  
 　　・[[Filter_Glow]]  
-　　・[[Filter_ColorBarance]]  
+　　・[[Filter_ColorBalance]]  
 　　・[[Filter_Posterize]]  
 
 　・[[CustomShader]]  
