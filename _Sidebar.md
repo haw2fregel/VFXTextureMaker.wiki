@@ -39,6 +39,7 @@
 
 　・[[Shock]]  
 　・[[EnergyBall]]  
+　・[[Flare]]  
 </details>
 
 <details>
