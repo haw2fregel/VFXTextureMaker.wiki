@@ -8,7 +8,7 @@
 
 |`Gradation`<br>グラデーションを制御します||![image](https://github.com/user-attachments/assets/cf16afc8-9437-4f79-819b-2a2388751206)|
 |---|---|---|
-|操作例||![image](https://github.com/user-attachments/assets/d594fff1-a337-4903-aff9-a3896107f37d)|
+|操作例||![Posterize](https://github.com/user-attachments/assets/56710ee3-1a7c-4074-a316-86c2483db2b2)|
 |`Reference`<br>グラデーションの参照情報を変更します<br><br>前Layerの色を利用<br>`R,G,B,A,Luminance`<br><br>UVを利用<br>`U,V`||![image](https://github.com/user-attachments/assets/90c49292-bc33-40e2-9324-1c43afee31c0)|
 |`Gradation`<br>グラデーションを調整します||![image](https://github.com/user-attachments/assets/a74958a3-9241-4595-a1a0-cfe649c842ff)|
 
