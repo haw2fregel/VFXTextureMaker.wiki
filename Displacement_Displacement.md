@@ -1,6 +1,6 @@
 
 
-|`Displacement_Displacement`<br>前Layerを変形します|![image](https://github.com/user-attachments/assets/90f7e02a-596c-4e7f-81f5-a93c060ecd50)|
+|`Displacement_Displacement`<br>Textureを変形します|![image](https://github.com/user-attachments/assets/90f7e02a-596c-4e7f-81f5-a93c060ecd50)|
 |---|---|
 
 # UVDeform
