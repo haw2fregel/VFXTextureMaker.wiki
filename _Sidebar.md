@@ -1,11 +1,11 @@
 　[トップ](https://github.com/haw2fregel/VFXTextureMaker/wiki)
 <details>
-<summary>はじめて利用する方はこちら</summary>
+<summary>はじめに</summary>
 　・[[インストール]]  
 
 　・[[テクスチャ生成をはじめる]]  
 　・[[ウィンドウの解説]]  
-
+</details>
 <details>
 <summary>[[Layer]]</summary>
 　・[[Clear]]  
