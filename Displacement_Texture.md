@@ -35,7 +35,7 @@
 # Displacement
 |`Displacement`<br>テクスチャの変形量を調整します||![image](https://github.com/user-attachments/assets/8a5437ee-c1d1-44f9-ab1f-ad567bea4f29)|
 |---|---|---|
-|操作例||![UVDeform](https://github.com/user-attachments/assets/c30e288c-b46d-4a7a-9e41-35a345c1f9ad)|
+|操作例||![Displacement](https://github.com/user-attachments/assets/eba289e4-3b6e-4ba9-9d97-228580baa750)|
 |`Channel`<br>通常はRチャンネルで横方向にGチャンネルに変形します<br>ここではチャンネルを入れ替えたり無効にすることができます||![image](https://github.com/user-attachments/assets/6405537b-5127-478f-83a9-ec7944740c49)|
 |`Strength`<br>変形量を調整します||![image](https://github.com/user-attachments/assets/93976009-c94c-4d06-ac5f-db80daea6bc0)|
 |`Weight`<br>チャンネル別に強さを調整します<br>RGBで強さを変えることで色収差のような表現になります||![image](https://github.com/user-attachments/assets/ddc04a9f-0077-40ae-b377-e7f6a249070b)|
