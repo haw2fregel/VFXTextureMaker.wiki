@@ -21,7 +21,7 @@
 
 |`TileAndOffset`<br>テクスチャの配置を調整します||![image](https://github.com/user-attachments/assets/e40ac7c7-deed-4ad4-ad06-e580175c5d56)|
 |---|---|---|
-|操作例||![image](https://github.com/user-attachments/assets/23ca262e-9564-46d6-9261-d4aea67a5185))
+|操作例||![TileAndOffset](https://github.com/user-attachments/assets/5083d1c0-c940-46fd-b3d5-7f822e81c7ce))
 |`Count`<br>配置数を変更します||![image](https://github.com/user-attachments/assets/3cf6c83e-a9e0-427a-8569-acb9168a50ad))
 |`Pos MinMax X`<br>X座標を調整します||![image](https://github.com/user-attachments/assets/568dc90f-2739-456a-83a8-426ce22341a5))
 |`Pos MinMax Y`<br>Y座標を調整します||![image](https://github.com/user-attachments/assets/dcf44c8b-b5c4-4d2b-9826-37d3ea009ff8))
