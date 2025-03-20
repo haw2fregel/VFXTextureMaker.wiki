@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>Layer</summary>
+<summary>[[Layer]]</summary>
 　・[[Clear]]  
 
 　・Draw  
