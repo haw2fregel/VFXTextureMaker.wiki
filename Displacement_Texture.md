@@ -33,3 +33,10 @@
 |`Repeat`<br>UV0~1で繰り返すようになります|frac(uv)|![image](https://github.com/user-attachments/assets/b95f9101-58fa-4d02-be6f-47fdce5164bc)|
 
 # Displacement
+|`Displacement`<br>テクスチャの変形量を調整します||![image](https://github.com/user-attachments/assets/8a5437ee-c1d1-44f9-ab1f-ad567bea4f29)|
+|---|---|---|
+|操作例||![UVDeform](https://github.com/user-attachments/assets/c30e288c-b46d-4a7a-9e41-35a345c1f9ad)|
+|`Channel`<br>通常はRチャンネルで横方向にGチャンネルに変形します<br>ここではチャンネルを入れ替えたり無効にすることができます||![image](https://github.com/user-attachments/assets/6405537b-5127-478f-83a9-ec7944740c49)|
+|`Strength`<br>変形量を調整します||![image](https://github.com/user-attachments/assets/93976009-c94c-4d06-ac5f-db80daea6bc0)|
+|`Weight`<br>チャンネル別に強さを調整します<br>RGBで強さを変えることで色収差のような表現になります||![image](https://github.com/user-attachments/assets/ddc04a9f-0077-40ae-b377-e7f6a249070b)|
+|`Repeat`<br>UV0~1からはみ出た際にループするようになります||![image](https://github.com/user-attachments/assets/bcdec78e-77ed-4659-b31e-640afd382aa4)|
