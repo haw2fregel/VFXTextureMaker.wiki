@@ -15,10 +15,10 @@
 <summary>Layer</summary>
 
 　・Draw  
-　　・[[Draw]]  
-　　・[[Noise]]  
-　　・[[Texture]]  
-　　・[[Shape]]  
+　　・[[Draw_Draw]]  
+　　・[[Draw_Texture]]  
+　　・[[Draw_Noise]]  
+　　・[[Draw_Shape]]  
 </details>
 <details>
 <summary>Tips</summary>
