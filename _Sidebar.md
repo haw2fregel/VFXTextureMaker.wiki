@@ -38,7 +38,6 @@
 　・[[Circle]]  
 
 　・[[Shock]]  
-
 　・[[EnergyBall]]  
 </details>
 
