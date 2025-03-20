@@ -1,6 +1,6 @@
 　[ホーム](https://github.com/haw2fregel/VFXTextureMaker/wiki)
 <details>
-<summary>はじめに</summary>
+<summary>[[はじめに]]</summary>
 　・[[インストール]]  
 
 　・[[テクスチャ生成をはじめる]]  
