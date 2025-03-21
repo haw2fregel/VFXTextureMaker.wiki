@@ -14,3 +14,8 @@
 |`Blur Size`<br>1回のサンプリングでずらす幅を調整します<br>ボケ具合が大きくなりますが、荒い印象になります||![image](https://github.com/user-attachments/assets/177ef353-7865-448d-b9b8-3bcf12da2e74)|
 |`Gausian Sigma`<br>減衰具合を調整します<br>SampleCountと比例するように大きくしていくと綺麗にボケ幅が広がります||![image](https://github.com/user-attachments/assets/852e96e8-465b-4954-b303-7c978fef7960)|
 |`Repeat`<br>Texture端がループするようになります<br>SampleCountと比例するように大きくしていくと綺麗にボケ幅が広がります||![image](https://github.com/user-attachments/assets/d1bc611d-c2bd-436b-a923-5c6a93811531)|
+
+
+|<img width=400/>|<img width=400/>|<img width=400/>|
+|:---:|:---:|:---:|
+|[[Displacement_Noise]]| [[Layer]] | [[Filter_GradationSample]] |
