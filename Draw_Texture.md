@@ -8,7 +8,7 @@
 
 |`Draw`<br>描画カラーを制御します||![image](https://github.com/user-attachments/assets/fa5c4e42-85d0-4aed-aece-03cd6daba4f9)|
 |---|---|---|
-|操作例||![DrawColor](https://github.com/user-attachments/assets/146e6c91-b641-4f2e-98eb-56eaebef1bb4)|
+|操作例||![画面録画 2025-03-21 162508](https://github.com/user-attachments/assets/ff46c194-0379-490f-9b9b-5afc8afb2e85)|
 |`Draw Color`<br>描画カラーを制御します|Draw *= DrawColor|![image](https://github.com/user-attachments/assets/c5298182-5770-4324-80d1-aa8e6ce0e728)|
 
 
@@ -16,7 +16,7 @@
 
 |`Texture`<br>描画Textureを変更します||![image](https://github.com/user-attachments/assets/84e66074-7c8b-4c97-9165-e255bca78ecb)|
 |---|---|---|
-|操作例||![DrawColor](https://github.com/user-attachments/assets/146e6c91-b641-4f2e-98eb-56eaebef1bb4)|
+|操作例||![画面録画 2025-03-21 162703](https://github.com/user-attachments/assets/2253a962-9b0f-4dc3-9c96-52e07dc6e66e)|
 |`Texture`<br>Textureを変更します||![image](https://github.com/user-attachments/assets/ce25745d-a55e-4789-a81a-3b0cb60516dd)|
 |`Filter　Mode`<br>描画フィルターを切り替えます<br>NonFilter：フィルターをかけずにそのまま描画します<br>Smooth Filter：ぼかしフィルターを掛けます||![image](https://github.com/user-attachments/assets/adad0c45-34ea-4deb-b692-e216539c7cc5)|
 
