@@ -13,3 +13,7 @@
 |以降にはShaderプロパティが表示されます|||
 |※ShaderGraph・コードベースどちらも利用できます<br>ShaderGraphでは「Unlit」「FullScreen」を推奨しています<br>(Alphaの処理が異なります)<br>「_MainTex」に1つ前のレイヤー画像<br>「_MaskTex」にマスクレイヤー画像が渡されます||![image](https://github.com/haw2fregel/VFXTextureMaker/assets/143925343/427960d3-f43f-45fe-b40d-794a47ecb161)|
 
+
+|<img width=400/>|<img width=400/>|<img width=400/>|
+|:---:|:---:|:---:|
+|[[Filter_Posterize]]| [[Layer]] ||
