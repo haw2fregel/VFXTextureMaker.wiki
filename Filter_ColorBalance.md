@@ -2,6 +2,10 @@
 |`Filter_ColorBalance`<br>色を補正します|![image](https://github.com/user-attachments/assets/68101dcd-3334-4377-8dba-a34a7b65403b)|
 |---|---|
 
+# 目次
+
+[Color Balance](https://github.com/haw2fregel/VFXTextureMaker/wiki/Filter_ColorBalance#color-balance)
+
 # Color Balance
 
 
