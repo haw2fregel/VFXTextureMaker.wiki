@@ -13,7 +13,7 @@
 
 # Texture
 
-|`Texture`<br>描画Textureを変更します||![image](https://github.com/user-attachments/assets/7044185e-1761-4265-b223-bc54210a2b58)|
+|`Texture`<br>Textureを変更します||![image](https://github.com/user-attachments/assets/7044185e-1761-4265-b223-bc54210a2b58)|
 |---|---|---|
 |操作例||![画面録画 2025-03-21 182038](https://github.com/user-attachments/assets/cd07d2ae-1832-403e-8c25-ed686e55ce66)|
 |`Texture`<br>Textureを変更します||![image](https://github.com/user-attachments/assets/36828d51-8bfd-435d-aa8e-b97fad1b9c33)|
