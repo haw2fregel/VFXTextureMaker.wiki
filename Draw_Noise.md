@@ -3,7 +3,7 @@
 |---|---|
 
 # Draw
-|`Draw`<br>描画カラーを制御します||![image](https://github.com/user-attachments/assets/fa5c4e42-85d0-4aed-aece-03cd6daba4f9)|
+|`Draw`<br>描画カラーを制御します||![Uploading 画面録画 2025-03-21 164349.gif…]()|
 |---|---|---|
 |操作例||![DrawColor](https://github.com/user-attachments/assets/146e6c91-b641-4f2e-98eb-56eaebef1bb4)|
 |`Draw Color`<br>描画カラーを制御します|Draw *= DrawColor|![image](https://github.com/user-attachments/assets/c5298182-5770-4324-80d1-aa8e6ce0e728)|
