@@ -3,6 +3,10 @@
 |`Filter_Posterize`<br>色数を制限します|![image](https://github.com/user-attachments/assets/2a62dadc-2347-4c8b-bd91-c12345dc785e)|
 |---|---|
 
+# 目次
+
+[Posterize](https://github.com/haw2fregel/VFXTextureMaker/wiki/Filter_Posterize#posterize)
+
 # Posterize
 
 
