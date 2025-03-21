@@ -16,7 +16,7 @@
 
 |`Texture`<br>描画Textureを変更します||![image](https://github.com/user-attachments/assets/84e66074-7c8b-4c97-9165-e255bca78ecb)|
 |---|---|---|
-|操作例||![DrawColor](https://github.com/user-attachments/assets/146e6c91-b641-4f2e-98eb-56eaebef1bb4)|
+|操作例||![画面録画 2025-03-21 162703](https://github.com/user-attachments/assets/88777718-d1ee-45c7-8b01-c6daf29093f7)|
 |`Texture`<br>Textureを変更します||![image](https://github.com/user-attachments/assets/ce25745d-a55e-4789-a81a-3b0cb60516dd)|
 |`Filter　Mode`<br>描画フィルターを切り替えます<br>NonFilter：フィルターをかけずにそのまま描画します<br>Smooth Filter：ぼかしフィルターを掛けます||![image](https://github.com/user-attachments/assets/adad0c45-34ea-4deb-b692-e216539c7cc5)|
 
