@@ -10,3 +10,7 @@
 |---|---|---|
 |操作例||![Posterize](https://github.com/user-attachments/assets/47a26efb-fb99-4931-b9a7-17625d0d4c9c)|
 |`Steps`<br>色数を変更します||![image](https://github.com/user-attachments/assets/b6afa541-f4f5-405b-bc74-0a370da37fe2)|
+
+|<img width=400/>|<img width=400/>|<img width=400/>|
+|:---:|:---:|:---:|
+|[[Filter_ColorBalance]]| [[Layer]] | [[CustomShader]] |
