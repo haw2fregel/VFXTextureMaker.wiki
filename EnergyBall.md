@@ -12,3 +12,6 @@
 |6|Gradationを調整します<br>画像参考|![image](https://github.com/user-attachments/assets/de22a5c6-1c3e-49ef-a324-bc429526197a)|
 ||完成||
 
+|<img width=400/>|<img width=400/>|<img width=400/>|
+|:---:|:---:|:---:|
+|[[Shock]]| [[作例]] | [[Flare]] |
