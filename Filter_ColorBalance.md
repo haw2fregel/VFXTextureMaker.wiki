@@ -13,3 +13,8 @@
 |`Hue`<br>色相||![image](https://github.com/user-attachments/assets/a8da21a1-24d9-4a8e-b77b-754aff55b0fd)|
 |`Saturation`<br>彩度||![image](https://github.com/user-attachments/assets/23a2847f-5dd1-492b-ac3b-7f956fa12480)|
 |`Value`<br>明るさ||![image](https://github.com/user-attachments/assets/da95efe8-b2a3-42de-8487-dde2fb21be70)|
+
+
+|<img width=400/>|<img width=400/>|<img width=400/>|
+|:---:|:---:|:---:|
+|[[Filter_Glow]]| [[Layer]] | [[Filter_Posterize]] |
