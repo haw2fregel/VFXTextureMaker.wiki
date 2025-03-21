@@ -3,6 +3,11 @@
 |`Draw_Draw`<br>テクスチャ全体を塗りつぶすLayerです|![image](https://github.com/user-attachments/assets/dfffeccc-6044-4b84-8604-d29d8b2a0cc7)|
 |---|---|
 
+# 目次
+[Draw](https://github.com/haw2fregel/VFXTextureMaker/wiki/Draw_Draw#draw)
+
+[Opacity](https://github.com/haw2fregel/VFXTextureMaker/wiki/Draw_Draw#opacity)
+
 # Draw
 
 
