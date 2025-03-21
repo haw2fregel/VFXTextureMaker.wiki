@@ -7,3 +7,6 @@
 |3|Opacityを調整します<br>Draw Channe:RGB 1|![image](https://github.com/user-attachments/assets/a0656c41-48fd-47e7-b57e-f37bc6d63313)|
 |4|完成です||
 
+|<img width=400/>|<img width=400/>|<img width=400/>|
+|:---:|:---:|:---:|
+|| [[作例]] | [[Shock]] |
