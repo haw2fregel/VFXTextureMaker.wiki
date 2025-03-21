@@ -31,4 +31,4 @@
 
 |<img width=400/>|<img width=400/>|<img width=400/>|
 |:---:|:---:|:---:|
-|[[Filter_GradationSample]]| [[Layer]] | [[Filter_ColorBlance]] |
+|[[Filter_GradationSample]]| [[Layer]] | [[Filter_ColorBalance]] |
